@@ -68,7 +68,7 @@ Small eval sets hide massive noise (±18 pts at n=25), and trivia leaderboards d
 **Latest pushes** <sub>(updated daily)</sub>
 
 <!-- LATEST:START -->
-- [**apex-garage**](https://github.com/dev-the-dev-while-deving/apex-garage) · car game · <sub>pushed 2026-12-06</sub>
+- [**apex-garage**](https://github.com/dev-the-dev-while-deving/apex-garage) · car game · <sub>pushed 2026-12-07</sub>
 - [**paidva-research-agent**](https://github.com/dev-the-dev-while-deving/paidva-research-agent) · Paidva: a research and statistics agent that shows its work. Tagged claims, sandboxed maths, verified citations, confidence you can rank by. Rust · free-tier models · AGPL-3.0. · <sub>pushed 2026-11-22</sub>
 - [**paidva-bench**](https://github.com/dev-the-dev-while-deving/paidva-bench) · Flagship real-world AI research & reasoning benchmark suite: 500 tasks across 8 domains x 6 workflows, statistical error bars, and public benchmark bridge. · <sub>pushed 2026-11-22</sub>
 <!-- LATEST:END -->
