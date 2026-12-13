@@ -68,8 +68,8 @@ Small eval sets hide massive noise (±18 pts at n=25), and trivia leaderboards d
 **Latest pushes** <sub>(updated daily)</sub>
 
 <!-- LATEST:START -->
+- [**anime-engine**](https://github.com/dev-the-dev-while-deving/anime-engine) · no description yet · <sub>pushed 2026-12-13</sub>
 - [**apex-garage**](https://github.com/dev-the-dev-while-deving/apex-garage) · car game · <sub>pushed 2026-12-12</sub>
-- [**anime-engine**](https://github.com/dev-the-dev-while-deving/anime-engine) · no description yet · <sub>pushed 2026-12-12</sub>
 - [**climber**](https://github.com/dev-the-dev-while-deving/climber) · no description yet · <sub>pushed 2026-12-11</sub>
 <!-- LATEST:END -->
 
